@@ -1,0 +1,22 @@
+# Build outputs (Odin)
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.o
+*.lib
+*.exp
+
+#IDE
+.vscode/
+.vs/
+*.swp
+*~
+
+# OS junk
+Thumbs.db
+Desktop.ini
+
+# Docs for now!
+*.md
