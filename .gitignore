@@ -1,22 +1,26 @@
-# Build outputs (Odin)
+# ============================================================================
+# ORBIT engine API - files that should never be pushed
+# ============================================================================
+
+# --- build outputs (C / C++) ---
+engine/build/
 *.exe
 *.dll
-*.pdb
-*.ilk
-*.obj
-*.o
 *.lib
 *.exp
+*.obj
+*.o
+*.pdb
+*.ilk
 
-#IDE
+# --- editor / OS junk ---
 .vscode/
 .vs/
 *.swp
 *~
-
-# OS junk
 Thumbs.db
 Desktop.ini
 
-# Docs for now!
+# --- docs: ignored by default, uncomment what you want to publish ---
 *.md
+!README.md
